@@ -1,0 +1,15 @@
+[package]
+name = "untitled1"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+routex-client = "0.18"
+tokio = { version = "1", features = ["full"] }
+uuid = { version = "1", features = ["v4"] }
+base64 = "0.22"
+
+jsonwebtoken = "10"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1.0.150"
+reqwest = { version = "0.13", features = ["native-tls"] }
